@@ -279,7 +279,7 @@
                         (when (file-remote-p default-directory)
                           (setq-local lsp-enable-file-watchers nil)))))
   :init (setenv "RUST_BACKTRACE" "1")
-  :custom (lsp-keymap-prefix "C-S-l"))
+  :custom (lsp-keymap-prefix "C-c C-l"))
 
 (use-package lsp-ui
   :ensure t
@@ -639,6 +639,7 @@
  '(ansi-color-names-vector
    (vector "#839496" "#dc322f" "#859900" "#b58900" "#268bd2" "#d33682" "#2aa198" "#fdf6e3"))
  '(auth-source-save-behavior nil)
+ '(backup-by-copying t)
  '(beacon-color "#d33682")
  '(column-number-mode t)
  '(cryptol-command "/opt/cryptol/bin/cryptol")

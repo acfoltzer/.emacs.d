@@ -449,7 +449,9 @@
 ;;;_ , rust
 (use-package rust-mode
   :ensure t
-  :commands rust-mode)
+  :commands rust-mode
+  :config
+  (setq-default flycheck-disabled-checkers '(rust rust-cargo rust-clippy)))
 
 ;;;_ , scheme
 (use-package scheme
